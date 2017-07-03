@@ -1,0 +1,33 @@
+This page outlines the schema of the database :
+*  Users
+   * user_id (int) 
+   * first_name (varchar)
+   * last_name (varchar)
+   * gender (varchar)
+   * email (varchar)
+   * contact_number (varchar)
+   * address (varchar)
+   * password (varchar)
+   * username (varchar)
+   * profile_pic (blob)
+   * status (tinyint) 
+   * is_admin (tinyint/boolean)
+*  Contests
+   * contest_id (int)
+   * title (varchar)
+   * description (text)
+   * prize (int)
+   * summary (text)
+   * gender (varchar)
+   * length (int)
+   * image (blob)
+*  Submissions
+   * sub_id (int)
+   * title (varchar)
+   * user_id (int)
+   * contest_id (int)
+   * description (text)
+*  Sellables
+   * sellable_id (int)
+   * sub_id (int)
+   * price (int)
