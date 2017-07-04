@@ -1,4 +1,6 @@
 This page outlines the schema of the database :
+(Note: This schema is under development and might be *extended* as new features are integrated)
+
 *  Users
    * user_id (int) 
    * first_name (varchar)
