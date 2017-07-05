@@ -1,1 +1,5 @@
-Welcome to the DesignMyShirt wiki!
+Welcome to DesignMyShirt's Development Wiki! In this Wiki, developers will be introduced the application structure and organization of DesignMyShirt as implemented using Code-Igniter. If time permits, the plan to migrate DesignMyShirt to more secure frameworks such as Meteor or the MEAN stack can be implemented as well.
+
+The focus of this wiki is on the app development phases. This does not explicitly detail how to use the application.  If you want to make use of this wiki, make sure that you have read set-up DesignMyShirt already in your local development environments refer to repository's **README.md**.
+
+Once you have done that, you can continue using this wiki for understanding how the application is organized as a directory, codebase and source distribution.  Documentation on how to perform unit, subsystem and system tests will alsp be featured in this wiki.
